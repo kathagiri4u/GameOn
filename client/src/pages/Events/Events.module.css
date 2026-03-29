@@ -1,0 +1,59 @@
+.eventsPage {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--space-lg);
+  padding-top: calc(var(--nav-height) + var(--space-xl));
+}
+
+.pageHeading {
+  font-family: var(--font-primary);
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+  color: var(--color-red-bright);
+  margin: 0 0 var(--space-xl) 0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.monthHeading {
+  font-family: var(--font-primary);
+  font-size: clamp(1rem, 3vw, 1.25rem);
+  color: var(--color-white);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 var(--space-md) 0;
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  position: sticky;
+  top: var(--nav-height);
+  background: var(--color-black);
+  z-index: 1;
+}
+
+.loadingMessage,
+.errorMessage,
+.emptyMessage {
+  text-align: center;
+  padding: var(--space-xl) 0;
+  font-family: var(--font-secondary);
+  font-size: 1rem;
+}
+
+.loadingMessage {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.errorMessage {
+  color: var(--color-red-bright);
+}
+
+.emptyMessage {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .eventsPage {
+    padding: var(--space-md);
+    padding-top: calc(var(--nav-height) + var(--space-lg));
+  }
+}

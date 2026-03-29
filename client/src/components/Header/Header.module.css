@@ -1,0 +1,263 @@
+.header {
+  background-color: var(--color-black);
+  border-bottom: 2px solid var(--color-red-mid);
+  height: var(--nav-height);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+/* Brand / Logo */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logo {
+  height: 44px;
+  width: auto;
+}
+
+.siteName {
+  font-family: var(--font-primary);
+  font-size: clamp(0.9rem, 2.5vw, 1.25rem);
+  color: var(--color-white);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 40vw;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.navLink {
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  color: var(--color-white);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: var(--space-sm) 0;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.navLink:hover {
+  color: var(--color-red-bright);
+  border-bottom-color: var(--color-red-bright);
+}
+
+.navLinkActive {
+  color: var(--color-red-bright);
+  border-bottom-color: var(--color-red-bright);
+}
+
+/* Dropdown */
+.navItemDropdown {
+  position: relative;
+}
+
+.navLinkDropdownTrigger {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.chevron {
+  font-size: 0.7rem;
+  transition: transform 0.2s;
+}
+
+.navItemDropdown:hover .chevron {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #111;
+  border: 1px solid var(--color-red-mid);
+  border-radius: 4px;
+  list-style: none;
+  margin: 0;
+  padding: var(--space-xs) 0;
+  min-width: 130px;
+  z-index: 200;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+}
+
+.dropdownLink {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: var(--space-sm) var(--space-md);
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  color: var(--color-white);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.dropdownLink:hover {
+  background-color: var(--color-red-deep);
+  color: var(--color-red-bright);
+}
+
+.dropdownLinkActive {
+  color: var(--color-red-bright);
+}
+
+/* CTA Button */
+.cta {
+  background-color: var(--color-red-bright);
+  color: var(--color-white);
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: 4px;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+}
+
+.cta:hover {
+  background-color: var(--color-red-mid);
+}
+
+/* Hamburger — hidden on desktop */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.bar {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-white);
+  border-radius: 2px;
+  transition: background-color 0.2s;
+}
+
+.hamburger:hover .bar {
+  background-color: var(--color-red-bright);
+}
+
+/* Mobile — ≤ 767px */
+@media (max-width: 767px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    background-color: var(--color-black);
+    border-top: 1px solid var(--color-red-deep);
+    border-bottom: 2px solid var(--color-red-mid);
+    padding: var(--space-md) var(--space-lg);
+  }
+
+  .navOpen {
+    display: flex;
+  }
+
+  .navList {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+  }
+
+  .navLink {
+    font-size: 1rem;
+    padding: var(--space-sm) 0;
+  }
+
+  .cta {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Mobile dropdown — stacked inline */
+  .navItemDropdown {
+    width: 100%;
+  }
+
+  .navLinkDropdownTrigger {
+    width: 100%;
+    justify-content: space-between;
+    padding: var(--space-sm) 0;
+    font-size: 1rem;
+  }
+
+  .dropdown {
+    position: static;
+    transform: none;
+    border: none;
+    border-left: 2px solid var(--color-red-mid);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+    margin-left: var(--space-md);
+    min-width: unset;
+  }
+
+  .dropdownLink {
+    font-size: 0.9rem;
+    padding: var(--space-xs) var(--space-sm);
+  }
+}

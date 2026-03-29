@@ -1,0 +1,172 @@
+[
+  {
+    "id": "appetizers",
+    "title": "Team Players",
+    "items": [
+      {
+        "id": "eggrolls",
+        "name": "Boudin Eggrolls",
+        "price": "$12.99",
+        "description": "Sriracha hollandaise.",
+        "image": null
+      },
+      {
+        "id": "shrimp-tostada",
+        "name": "Crispy Korean Shrimp Tostada",
+        "price": "$15",
+        "description": "Avocado crema, pickled onion, cilantro, hot honey drizzle.",
+        "image": null
+      },
+      {
+        "id": "flat-bread",
+        "name": "Burrata Flatbread",
+        "price": "$14",
+        "description": "Choice of pesto or marinara, arugula, confit tomato, burrata.",
+        "image": null
+      },
+      {
+        "id": "taquitos",
+        "name": "Hatch Chili Chicken Taquitos",
+        "price": "$13",
+        "description": "Queso blanco.",
+        "image": null
+      },
+      {
+        "id": "hummus",
+        "name": "Hummus",
+        "price": "$12",
+        "description": "Grilled pita, sliced vegetables.",
+        "image": null
+      },
+      {
+        "id": "nachos",
+        "name": "Game On Nachos",
+        "price": "$15",
+        "description": "Tortilla chips, queso blanco, black beans, guacamole, pickled red onion, game on sauce.",
+        "image": null
+      },
+      {
+        "id": "poppers",
+        "name": "Jalapeño Poppers",
+        "price": "$11",
+        "description": "Eight pieces, chipotle aioli.",
+        "image": null
+      },
+      {
+        "id": "picklefries",
+        "name": "Masa Pickle Fries",
+        "price": "$10",
+        "description": "Garlic aioli, lime cheek.",
+        "image": null
+      },
+      {
+        "id": "french-fries",
+        "name": "Loaded French Fries or Potato Skins",
+        "price": "$11",
+        "description": "Choice of fries or potato skins. Crispy bacon, cheddar, sour cream, scallions.",
+        "image": null
+      },
+      {
+        "id": "wings",
+        "name": "Crispy Chicken Wings",
+        "price": "$10",
+        "description": "Choice of six or twelve wings. Celery, carrots, ranch or blue cheese. Choice of sauce: garlic parmesan, sweet chili, mango habanero, sriracha honey, honey barbecue, buffalo, game on.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "id": "entrees",
+    "title": "The Big Leagues",
+    "items": [
+      {
+        "id": "classic-smash-burger",
+        "name": "Classic Smash Burger",
+        "price": "$13.99",
+        "description": "Two smashed beef patties, American cheese, lettuce, tomato, onion, pickles, and house sauce on a brioche bun.",
+        "image": null
+      },
+      {
+        "id": "bacon-bbq-burger",
+        "name": "Bacon BBQ Burger",
+        "price": "$14.99",
+        "description": "Beef patty topped with crispy bacon, cheddar cheese, onion rings, and smoky BBQ sauce.",
+        "image": null
+      },
+      {
+        "id": "mushroom-swiss-burger",
+        "name": "Mushroom Swiss Burger",
+        "price": "$14.99",
+        "description": "Beef patty topped with sautéed mushrooms, Swiss cheese, and garlic aioli.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "id": "kids",
+    "title": "Rookie Menu",
+    "items": [
+      {
+        "id": "crispy-chicken-sandwich",
+        "name": "Crispy Chicken Sandwich",
+        "price": "$12.99",
+        "description": "Hand-breaded crispy chicken breast, pickles, and house sauce on a toasted brioche bun.",
+        "image": null
+      },
+      {
+        "id": "philly-cheesesteak",
+        "name": "Philly Cheesesteak",
+        "price": "$13.99",
+        "description": "Shaved ribeye, sautéed peppers and onions, and melted provolone on a hoagie roll.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "id": "sides",
+    "title": "SideLiners",
+    "items": [
+      {
+        "id": "fries",
+        "name": "Fries",
+        "price": "$6",
+        "description": "Golden crispy fries seasoned with our house blend.",
+        "image": null
+      },
+      {
+        "id": "onion-rings",
+        "name": "Onion Rings",
+        "price": "$7",
+        "description": "Beer-battered onion rings served with ranch.",
+        "image": null
+      },
+      {
+        "id": "macncheese",
+        "name": "White Cheddar Cavatappi Macaroni and Cheese",
+        "price": "$8",
+        "description": "Mixed greens, tomato, cucumber, croutons, and your choice of dressing.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "id": "desserts",
+    "title": "VICTORY LAP",
+    "items": [
+      {
+        "id": "churrocake",
+        "name": "Churro Cake",
+        "price": "$12",
+        "description": "Spiced bundt cake, dulce de leche, sugar streusel, vanilla ice cream",
+        "image": "/src/assets/images/menu/food/desserts/brownie.jpg"
+      },
+      {
+        "id": "browniestack",
+        "name": "Game On Brownie Stack",
+        "price": "$13",
+        "description": "Fudgey brownie, chocolate sauce, vanilla ice cream, candied walnuts, whipped cream, cherry, game on sprinkles",
+        "image": "/src/assets/images/menu/food/desserts/brownie.jpg"
+      }
+    ]
+  }
+]
