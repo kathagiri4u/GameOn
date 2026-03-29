@@ -1,0 +1,27 @@
+:root {
+  /* Brand Colors */
+  --color-black: #000000;
+  --color-red-deep: #3e0603;
+  --color-red-mid: #880b23;
+  --color-red-bright: #cd0000;
+  --color-white: #ffffff;
+
+  /* Typography */
+  --font-primary: 'Graduate', sans-serif;
+  --font-secondary: 'Alegreya Sans SC', sans-serif;
+
+  /* Layout */
+  --nav-height: 72px;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 48px;
+
+  /* Breakpoints (reference only — use in media queries) */
+  /* --bp-mobile: 320px  */
+  /* --bp-tablet: 768px  */
+  /* --bp-desktop: 1024px */
+}

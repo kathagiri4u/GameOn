@@ -1,0 +1,19 @@
+{
+  "address": "15609 Ronald W Reagan Blvd A-100, Leander, TX 78641",
+  "phone": "(512) 986-4010",
+  "hours": {
+    "Monday":    "Closed",
+    "Tuesday":   "4:00 PM – 11:00 PM",
+    "Wednesday": "4:00 PM – 11:00 PM",
+    "Thursday":  "4:00 PM – 12:00 AM",
+    "Friday":    "4:00 PM – 12:00 AM",
+    "Saturday":  "4:00 PM – 12:00 AM",
+    "Sunday":    "4:00 PM – 11:00 PM"
+  },
+  "socialLinks": [
+    { "platform": "Instagram", "url": "https://www.instagram.com/gameonbaratx?igsh=dzMzMWNoZTM2dG1i", "icon": "ICON_INSTAGRAM" },
+    { "platform": "Facebook",  "url": "https://facebook.com/gameonaustintx",  "icon": "ICON_FACEBOOK"  },
+    { "platform": "X",         "url": "https://x.com/gameonaustintx",         "icon": "ICON_X"         }
+  ],
+  "legalText": "© 2026 GameOn Bar & Grill. All rights reserved."
+}

@@ -1,0 +1,172 @@
+.page {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Hero ──────────────────────────────────────────── */
+.hero {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - var(--nav-height));
+  min-height: 480px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-black);
+}
+
+/* YouTube iframe scaled to cover the full area */
+.videoWrap {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.videoFrame {
+  position: absolute;
+  /* Oversized to cover all aspect ratios — YouTube embed has 16:9 content */
+  top: 50%;
+  left: 50%;
+  width: 100vw;
+  height: 56.25vw;     /* 16:9 ratio based on width */
+  min-height: 100%;
+  min-width: 177.78vh; /* 16:9 ratio based on height */
+  transform: translate(-50%, -50%);
+  border: none;
+}
+
+/* Dark overlay so text is legible */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.55) 0%,
+    rgba(0, 0, 0, 0.45) 50%,
+    rgba(62, 6, 3, 0.7) 100%
+  );
+}
+
+/* ── Hero content ──────────────────────────────────── */
+.heroContent {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 0 var(--space-lg);
+  max-width: 800px;
+  width: 100%;
+}
+
+.tagline {
+  font-family: var(--font-secondary);
+  font-size: clamp(0.8rem, 2vw, 1rem);
+  color: var(--color-red-bright);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  margin-bottom: var(--space-sm);
+}
+
+.heroHeading {
+  font-family: var(--font-primary);
+  font-size: clamp(2rem, 7vw, 4rem);
+  color: var(--color-white);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+  margin-bottom: var(--space-xl);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+
+.heroCtas {
+  display: flex;
+  gap: var(--space-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ctaPrimary {
+  background-color: var(--color-red-bright);
+  color: var(--color-white);
+  font-family: var(--font-primary);
+  font-size: clamp(0.8rem, 2vw, 0.9rem);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.875rem 1.75rem;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.ctaPrimary:hover {
+  background-color: var(--color-red-mid);
+}
+
+.ctaSecondary {
+  background-color: transparent;
+  color: var(--color-white);
+  font-family: var(--font-primary);
+  font-size: clamp(0.8rem, 2vw, 0.9rem);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.875rem 1.75rem;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.ctaSecondary:hover {
+  border-color: var(--color-white);
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* ── Play/Pause toggle ─────────────────────────────── */
+.videoToggle {
+  position: absolute;
+  bottom: var(--space-lg);
+  right: var(--space-lg);
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(0, 0, 0, 0.45);
+  color: var(--color-white);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.videoToggle:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+  border-color: var(--color-white);
+}
+
+/* ── Mobile ────────────────────────────────────────── */
+@media (max-width: 479px) {
+  .hero {
+    min-height: 360px;
+  }
+
+  .heroContent {
+    padding: 0 var(--space-md);
+  }
+
+  .heroCtas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ctaPrimary,
+  .ctaSecondary {
+    width: 100%;
+    justify-content: center;
+  }
+}
