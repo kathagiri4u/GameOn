@@ -7,7 +7,7 @@ function MenuItemCard({ item }) {
     <div className={styles.card}>
       <div className={styles.imageWrap}>
         {item.image
-          ? <img src={item.image} alt={item.name} className={styles.image} />
+          ? <img src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}${item.image}`} alt={item.name} className={styles.image} />
           : <div className={styles.imagePlaceholder} aria-hidden="true" />
         }
       </div>

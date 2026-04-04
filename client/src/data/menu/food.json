@@ -163,14 +163,14 @@
         "name": "Churro Cake",
         "price": "$12",
         "description": "Spiced bundt cake, dulce de leche, sugar streusel, vanilla ice cream",
-        "image": "/src/assets/images/menu/food/desserts/brownie.jpg"
+        "image": "/images/menu/food/desserts/brownie.jpg"
       },
       {
         "id": "browniestack",
         "name": "Game On Brownie Stack",
         "price": "$13",
         "description": "Fudgey brownie, chocolate sauce, vanilla ice cream, candied walnuts, whipped cream, cherry, game on sprinkles",
-        "image": "/src/assets/images/menu/food/desserts/brownie.jpg"
+        "image": "/images/menu/food/desserts/brownie.jpg"
       }
     ]
   }
