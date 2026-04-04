@@ -19,6 +19,16 @@ function MenuItemCard({ item }) {
         {item.description && (
           <p className={styles.itemDescription}>{item.description}</p>
         )}
+        {item.addOns && item.addOns.length > 0 && (
+          <ul className={styles.addOns}>
+            {item.addOns.map((addon) => (
+              <li key={addon.name} className={styles.addOn}>
+                <span className={styles.addOnLabel}>+ {addon.name}</span>
+                <span className={styles.addOnPrice}>{addon.price}</span>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
     </div>
   )

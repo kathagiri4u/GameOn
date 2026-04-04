@@ -1,45 +1,48 @@
+import { Link } from 'react-router-dom'
+import { STORY, EMPLOYMENT } from '../../data/site/siteContent'
+import logoSrc from '../../assets/images/logo/gameon-logo.jpeg'
 import styles from './About.module.css'
 
 export default function About() {
   return (
     <main className={styles.page}>
-      <div className={styles.container}>
 
-        <h1 className={styles.title}>Our Story</h1>
-
-        <p className={styles.lead}>
-          Game&apos;s always on — and so is the flavor. GameOn Bar &amp; Grill brings sports, friends,
-          and flavor under one roof. Our menu is built for every play: wings that kick, burgers that
-          stack, and tacos that win the crowd. Grab a beer, settle in, and make this your spot —
-          win, lose, or overtime.
-        </p>
-
-        <div className={styles.divider} />
-
-        <p className={styles.body}>
-          GameOn Bar &amp; Grill is more than just a sports bar — it&apos;s Leander&apos;s new local
-          hangout. We built it around one simple idea: bring people together over great food, good
-          energy, and Texas pride.
-        </p>
-
-        <p className={styles.body}>
-          Everything about GameOn reflects our community — bold, friendly, and honest. The menu
-          focuses on favorites people crave again and again: smash burgers, wings, brisket melts,
-          tacos, and sharables made for watching the game or catching up with friends.
-        </p>
-
-        <p className={styles.body}>
-          We designed the space in black and red to capture game-day excitement — big screens, great
-          playlists, and an atmosphere where everyone feels like a regular.
-        </p>
-
-        <p className={styles.body}>
-          GameOn is about connection — neighbors, families, and fans all coming together in one place
-          that feels like home. We&apos;re proud to call Leander home — and our goal is simple: to make
-          GameOn the go-to spot for food, friends, and local flavor.
-        </p>
-
+      {/* ── Hero Banner ── */}
+      <div className={styles.heroBanner}>
+        <h1 className={styles.heroHeading}>About GameOn</h1>
+        <p className={styles.heroTagline}>Leander&apos;s Premier Sports Bar</p>
       </div>
+
+      {/* ── Our Story ── */}
+      <section className={styles.section} aria-labelledby="about-story">
+        <div className={styles.container}>
+          <div className={styles.storyGrid}>
+            <div className={styles.storyImageWrap}>
+              <img src={logoSrc} alt="GameOn Bar & Grill logo" className={styles.storyLogo} />
+            </div>
+            <div className={styles.storyText}>
+              <h2 id="about-story" className={styles.sectionHeading}>Our Story</h2>
+              {STORY.full.split('\n\n').map((para, i) => (
+                <p key={i} className={styles.body}>{para}</p>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Our Space ── */}
+      <section className={`${styles.section} ${styles.sectionAlt}`} aria-labelledby="about-space">
+        <div className={styles.container}>
+          <h2 id="about-space" className={styles.sectionHeading}>Our Space</h2>
+          <p className={styles.body}>{STORY.space}</p>
+        </div>
+      </section>
+
+      {/* ── Back to Home ── */}
+      <div className={styles.backLink}>
+        <Link to="/" className={styles.backAnchor}>← Back to Home</Link>
+      </div>
+
     </main>
   )
 }

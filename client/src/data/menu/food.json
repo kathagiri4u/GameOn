@@ -43,7 +43,12 @@
         "name": "Game On Nachos",
         "price": "$15",
         "description": "Tortilla chips, queso blanco, black beans, guacamole, pickled red onion, game on sauce.",
-        "image": null
+        "image": null,
+        "addOns": [
+          { "name": "Crispy Chicken", "price": "$4" },
+          { "name": "Birria",         "price": "$4" },
+          { "name": "Brisket",        "price": "$6" }
+        ]
       },
       {
         "id": "poppers",

@@ -4,7 +4,6 @@
   padding: var(--space-xl) var(--space-lg) var(--space-lg);
 }
 
-/* Three-column grid on desktop */
 .grid {
   max-width: 1200px;
   margin: 0 auto;
@@ -21,7 +20,7 @@
 
 @media (min-width: 1024px) {
   .grid {
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1.2fr 1fr 0.9fr;
   }
 }
 
@@ -47,8 +46,18 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-sm);
-  color: var(--color-white);
   line-height: 1.6;
+}
+
+.addressLink {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  transition: color 0.2s;
+}
+
+.addressLink:hover {
+  color: var(--color-red-bright);
 }
 
 .phone {
@@ -62,33 +71,52 @@
   color: var(--color-red-bright);
 }
 
+.emailLink {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.85rem;
+  transition: color 0.2s;
+}
+
+.emailLink:hover {
+  color: var(--color-red-bright);
+}
+
 /* Hours */
 .hoursList {
   display: flex;
   flex-direction: column;
-  gap: var(--space-xs);
+  gap: 2px;
 }
 
 .hoursRow {
   display: flex;
   justify-content: space-between;
   gap: var(--space-md);
-  font-size: 0.9rem;
+  font-size: 0.88rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 0.3rem 0;
 }
 
 .day {
   color: var(--color-white);
-  font-weight: bold;
-  min-width: 6rem;
+  min-width: 5.5rem;
 }
 
 .time {
-  color: var(--color-white);
+  color: rgba(255, 255, 255, 0.7);
   text-align: right;
 }
 
 .closed {
-  color: var(--color-red-mid);
+  color: rgba(255, 255, 255, 0.3);
+  font-style: italic;
+}
+
+.hoursSummary {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.35);
+  line-height: 1.6;
+  margin-top: var(--space-sm);
 }
 
 /* Social */
@@ -117,17 +145,42 @@
 .socialIcon {
   width: 20px;
   height: 20px;
-  color: var(--color-white);
-  fill: var(--color-white);
 }
 
-/* Legal */
-.legal {
+/* Quick Links */
+.quickLinksNav {
+  margin-top: var(--space-md);
+}
+
+.quickLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.quickLink {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.55);
+  transition: color 0.2s;
+}
+
+.quickLink:hover {
+  color: var(--color-red-bright);
+}
+
+/* Legal bar */
+.legalBar {
   max-width: 1200px;
   margin: var(--space-xl) auto 0;
   padding-top: var(--space-md);
-  border-top: 1px solid var(--color-red-deep);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
   text-align: center;
-  font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 767px) {
+  .footer {
+    padding-bottom: calc(56px + var(--space-lg));
+  }
 }

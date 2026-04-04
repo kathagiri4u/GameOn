@@ -1,0 +1,87 @@
+.carousel {
+  position: relative;
+  overflow: hidden;
+}
+
+.track {
+  position: relative;
+}
+
+.slide {
+  display: none;
+}
+
+.slideActive {
+  display: block;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Prev / Next buttons */
+.prevBtn,
+.nextBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  color: var(--color-white);
+  font-size: 1.6rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.prevBtn { left: 0.5rem; }
+.nextBtn { right: 0.5rem; }
+
+@media (max-width: 479px) {
+  .prevBtn,
+  .nextBtn {
+    display: none;
+  }
+}
+
+.prevBtn:hover,
+.nextBtn:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+  border-color: var(--color-red-bright);
+}
+
+/* Dot navigation */
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-top: 1.25rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  border: none;
+  cursor: pointer;
+  /* Larger tap target */
+  padding: 10px;
+  box-sizing: content-box;
+  background-clip: content-box;
+  transition: background-color 0.2s;
+}
+
+.dotActive {
+  background: var(--color-red-bright);
+  background-clip: content-box;
+}
