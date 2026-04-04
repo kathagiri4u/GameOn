@@ -2,9 +2,13 @@ import { render, screen } from '@testing-library/react'
 import App from './App'
 
 describe('App', () => {
+  beforeEach(() => {
+    // Set URL to match BrowserRouter basename="/GameOn"
+    window.history.pushState({}, '', '/GameOn/')
+  })
+
   it('renders without crashing', () => {
     render(<App />)
-    // Home page hero heading should be present
     expect(document.body).toBeTruthy()
   })
 
