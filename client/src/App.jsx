@@ -1,7 +1,14 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { useEffect } from 'react'
 import Layout from './components/Layout/Layout'
 import Home from './pages/Home/Home'
 import { Navigate } from 'react-router-dom'
+
+function ScrollToTop() {
+  const { pathname } = useLocation()
+  useEffect(() => { window.scrollTo(0, 0) }, [pathname])
+  return null
+}
 import Food from './pages/Menu/Food'
 import Brunch from './pages/Menu/Brunch'
 import Drinks from './pages/Menu/Drinks'
@@ -14,6 +21,7 @@ import Employment from './pages/Employment/Employment'
 export default function App() {
   return (
     <BrowserRouter basename="/GameOn">
+      <ScrollToTop />
       <Layout>
         <Routes>
           <Route path="/"            element={<Home />} />
