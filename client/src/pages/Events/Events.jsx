@@ -19,7 +19,11 @@ export default function Events() {
     []
   )
 
-  const days = [...groupedEvents.entries()]
+  // Today's date as YYYY-MM-DD in local time (no UTC shift)
+  const today = new Date()
+  const todayStr = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`
+
+  const days = [...groupedEvents.entries()].filter(([date]) => date >= todayStr)
   let lastMonth = null
 
   return (
