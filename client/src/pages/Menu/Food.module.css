@@ -26,18 +26,12 @@
   border-bottom: 2px solid var(--color-red-deep);
   margin: 0 calc(-1 * var(--space-lg));
   padding: 0 var(--space-lg);
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.sectionNav::-webkit-scrollbar {
-  display: none;
 }
 
 .sectionNavList {
   display: flex;
+  flex-wrap: wrap;
   gap: 0;
-  min-width: max-content;
 }
 
 .sectionNavBtn {
@@ -242,6 +236,17 @@
   .sectionNav {
     margin: 0 calc(-1 * var(--space-md));
     padding: 0 var(--space-md);
+  }
+
+  .sectionNavList {
+    justify-content: space-between;
+  }
+
+  .sectionNavBtn {
+    flex: 1 1 auto;
+    text-align: center;
+    padding-left: var(--space-sm);
+    padding-right: var(--space-sm);
   }
 
   .grid {
