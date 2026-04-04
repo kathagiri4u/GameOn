@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>GameOn Bar &amp; Grill</title>
+  <script>
+    // GitHub Pages SPA redirect: store the path and redirect to index.html
+    var path = window.location.pathname.replace('/GameOn', '') || '/';
+    sessionStorage.setItem('spa-redirect', path + window.location.search);
+    window.location.replace('/GameOn/');
+  </script>
+</head>
+<body></body>
+</html>
