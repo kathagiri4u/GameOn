@@ -5,13 +5,14 @@
   --color-red-mid: #880b23;
   --color-red-bright: #cd0000;
   --color-white: #ffffff;
+  --color-cream: #f5efe0;
 
   /* Typography */
   --font-primary: 'Graduate', sans-serif;
   --font-secondary: 'Alegreya Sans SC', sans-serif;
 
   /* Layout */
-  --nav-height: 72px;
+  --nav-height: 80px;
 
   /* Spacing */
   --space-xs: 4px;
