@@ -13,7 +13,7 @@ import Employment from './pages/Employment/Employment'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/GameOn">
       <Layout>
         <Routes>
           <Route path="/"            element={<Home />} />
